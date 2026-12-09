@@ -1,9 +1,25 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
     id("com.google.gms.google-services")
 }
+
+// Cargamos las propiedades locales para evitar exponer
+// las credenciales de la API en el repositorio de GitHub.
+val localProperties = Properties()
+
+val localPropertiesFile = rootProject.file("local.properties")
+
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.inputStream().use {
+        localProperties.load(it)
+    }
+}
+
+val footballApiKey = localProperties.getProperty("FOOTBALL_API_KEY", "")
 
 android {
     namespace = "com.example.laligainsight"
@@ -17,6 +33,8 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        // Incorporamos el token de football-Data a la configuración de compilación
+        buildConfigField("String", "FOOTBALL_API_KEY", "\"$footballApiKey\"")
     }
 
     buildTypes {
@@ -39,6 +57,9 @@ android {
     buildFeatures {
         viewBinding = true
         compose = true
+
+        // Habilitamos buildConfig para acceder al token desde Kotlin
+        buildConfig = true
     }
 }
 
