@@ -1,0 +1,745 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1550" height="3996" viewBox="0 0 1550 3996">
+<rect width="1550" height="3996" fill="#FAFAFA"/>
+<rect x="0" y="0" width="1550" height="38" fill="#1B2B4B"/>
+<text x="775" y="24" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#35D6A3">LaLigaInsight  –  Diagrama UML de Clases</text>
+<text x="775" y="34" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="9" fill="#ffffff88">Android · Kotlin · Jetpack Compose · Firebase · Retrofit2 · MVVM</text>
+<rect x="22" y="42" width="1506" height="718" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="64" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">📦  Capa · MODELO  –  Data Classes &amp; Respuestas API</text>
+<line x1="30" y1="68" x2="1520" y2="68" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="91" width="310" height="196" rx="6" fill="#00000018"/>
+<rect x="30" y="88" width="310" height="196" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="30" y="88" width="310" height="26" rx="6" fill="#1D9E75"/>
+<rect x="30" y="106" width="310" height="8" fill="#1D9E75"/>
+<text x="185" y="105" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Usuario</text>
+<text x="38" y="130" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">uid: String</text>
+<text x="38" y="146" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">email: String</text>
+<text x="38" y="162" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">username: String</text>
+<text x="38" y="178" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">usernameLowercase: String</text>
+<text x="38" y="194" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">favoriteTeam: String</text>
+<text x="38" y="210" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">favoriteTeamCrest: String</text>
+<text x="38" y="226" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">profileImageUrl: String</text>
+<text x="38" y="242" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">friends: List&lt;String&gt;</text>
+<text x="38" y="258" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">sentRequests: List&lt;String&gt;</text>
+<text x="38" y="274" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">receivedRequests: List&lt;String&gt;</text>
+<rect x="357" y="91" width="145" height="100" rx="6" fill="#00000018"/>
+<rect x="354" y="88" width="145" height="100" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="354" y="88" width="145" height="26" rx="6" fill="#1D9E75"/>
+<rect x="354" y="106" width="145" height="8" fill="#1D9E75"/>
+<text x="426" y="105" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Equipo</text>
+<text x="362" y="130" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">id: Int</text>
+<text x="362" y="146" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">name: String</text>
+<text x="362" y="162" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">crest: String</text>
+<text x="362" y="178" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">venue: String?</text>
+<rect x="516" y="91" width="207" height="132" rx="6" fill="#00000018"/>
+<rect x="513" y="88" width="207" height="132" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="513" y="88" width="207" height="26" rx="6" fill="#1D9E75"/>
+<rect x="513" y="106" width="207" height="8" fill="#1D9E75"/>
+<text x="616" y="105" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Player</text>
+<text x="521" y="130" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">id: Int</text>
+<text x="521" y="146" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">name: String</text>
+<text x="521" y="162" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">position: String?</text>
+<text x="521" y="178" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">dateOfBirth: String?</text>
+<text x="521" y="194" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">nationality: String?</text>
+<text x="521" y="210" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">shirtNumber: Int?</text>
+<rect x="737" y="91" width="404" height="173" rx="6" fill="#00000018"/>
+<rect x="734" y="88" width="404" height="173" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="734" y="88" width="404" height="26" rx="6" fill="#1D9E75"/>
+<rect x="734" y="106" width="404" height="8" fill="#1D9E75"/>
+<text x="936" y="105" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Scorer</text>
+<text x="742" y="130" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">player: PlayerScorer</text>
+<text x="742" y="146" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">team: TeamScorer</text>
+<text x="742" y="162" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">playedMatches: Int</text>
+<text x="742" y="178" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">goals: Int</text>
+<text x="742" y="194" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">assists: Int</text>
+<line x1="734" y1="200" x2="1138" y2="200" stroke="#0F6E56" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="742" y="216" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C" font-style="italic">scorerPoints: Int  «computed»</text>
+<text x="742" y="232" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C" font-style="italic">goalsPerMatch: Float  «computed»</text>
+<text x="742" y="248" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C" font-style="italic">scorerPointsPerMatch: Float  «computed»</text>
+<rect x="1155" y="91" width="207" height="84" rx="6" fill="#00000018"/>
+<rect x="1152" y="88" width="207" height="84" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="1152" y="88" width="207" height="26" rx="6" fill="#1D9E75"/>
+<rect x="1152" y="106" width="207" height="8" fill="#1D9E75"/>
+<text x="1255" y="105" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PlayerScorer</text>
+<text x="1160" y="130" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">id: Int</text>
+<text x="1160" y="146" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">name: String</text>
+<text x="1160" y="162" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">nationality: String?</text>
+<rect x="1376" y="91" width="145" height="84" rx="6" fill="#00000018"/>
+<rect x="1373" y="88" width="145" height="84" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="1373" y="88" width="145" height="26" rx="6" fill="#1D9E75"/>
+<rect x="1373" y="106" width="145" height="8" fill="#1D9E75"/>
+<text x="1445" y="105" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">TeamScorer</text>
+<text x="1381" y="130" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">id: Int</text>
+<text x="1381" y="146" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">name: String</text>
+<text x="1381" y="162" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">crest: String?</text>
+<rect x="33" y="309" width="202" height="148" rx="6" fill="#00000018"/>
+<rect x="30" y="306" width="202" height="148" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="30" y="306" width="202" height="26" rx="6" fill="#1D9E75"/>
+<rect x="30" y="324" width="202" height="8" fill="#1D9E75"/>
+<text x="131" y="323" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Match</text>
+<text x="38" y="348" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">utcDate: String</text>
+<text x="38" y="364" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">status: String</text>
+<text x="38" y="380" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">matchday: Int?</text>
+<text x="38" y="396" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">venue: String?</text>
+<text x="38" y="412" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">homeTeam: MatchTeam</text>
+<text x="38" y="428" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">awayTeam: MatchTeam</text>
+<text x="38" y="444" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">score: Score</text>
+<rect x="249" y="309" width="149" height="84" rx="6" fill="#00000018"/>
+<rect x="246" y="306" width="149" height="84" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="246" y="306" width="149" height="26" rx="6" fill="#1D9E75"/>
+<rect x="246" y="324" width="149" height="8" fill="#1D9E75"/>
+<text x="320" y="323" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">MatchTeam</text>
+<text x="254" y="348" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">id: Int</text>
+<text x="254" y="364" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">name: String</text>
+<text x="254" y="380" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">crest: String?</text>
+<rect x="412" y="309" width="244" height="52" rx="6" fill="#00000018"/>
+<rect x="409" y="306" width="244" height="52" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="409" y="306" width="244" height="26" rx="6" fill="#1D9E75"/>
+<rect x="409" y="324" width="244" height="8" fill="#1D9E75"/>
+<text x="531" y="323" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Score</text>
+<text x="417" y="348" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">fullTime: FullTimeScore</text>
+<rect x="670" y="309" width="138" height="68" rx="6" fill="#00000018"/>
+<rect x="667" y="306" width="138" height="68" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="667" y="306" width="138" height="26" rx="6" fill="#1D9E75"/>
+<rect x="667" y="324" width="138" height="8" fill="#1D9E75"/>
+<text x="736" y="323" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">FullTimeScore</text>
+<text x="675" y="348" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">home: Int?</text>
+<text x="675" y="364" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">away: Int?</text>
+<rect x="822" y="309" width="234" height="196" rx="6" fill="#00000018"/>
+<rect x="819" y="306" width="234" height="196" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="819" y="306" width="234" height="26" rx="6" fill="#1D9E75"/>
+<rect x="819" y="324" width="234" height="8" fill="#1D9E75"/>
+<text x="936" y="323" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">StandingTeam</text>
+<text x="827" y="348" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">position: Int</text>
+<text x="827" y="364" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">team: StandingTeamInfo</text>
+<text x="827" y="380" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">playedGames: Int</text>
+<text x="827" y="396" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">won: Int</text>
+<text x="827" y="412" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">draw: Int</text>
+<text x="827" y="428" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">lost: Int</text>
+<text x="827" y="444" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">points: Int</text>
+<text x="827" y="460" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">goalsFor: Int</text>
+<text x="827" y="476" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">goalsAgainst: Int</text>
+<text x="827" y="492" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">goalDifference: Int</text>
+<rect x="1070" y="309" width="266" height="68" rx="6" fill="#00000018"/>
+<rect x="1067" y="306" width="266" height="68" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="1067" y="306" width="266" height="26" rx="6" fill="#1D9E75"/>
+<rect x="1067" y="324" width="266" height="8" fill="#1D9E75"/>
+<text x="1200" y="323" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Standing</text>
+<text x="1075" y="348" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">type: String</text>
+<text x="1075" y="364" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">table: List&lt;StandingTeam&gt;</text>
+<rect x="1350" y="309" width="170" height="84" rx="6" fill="#00000018"/>
+<rect x="1347" y="306" width="170" height="84" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="1347" y="306" width="170" height="26" rx="6" fill="#1D9E75"/>
+<rect x="1347" y="324" width="170" height="8" fill="#1D9E75"/>
+<text x="1432" y="323" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">StandingTeamInfo</text>
+<text x="1355" y="348" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">id: Int</text>
+<text x="1355" y="364" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">name: String</text>
+<text x="1355" y="380" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">crest: String</text>
+<rect x="33" y="527" width="130" height="52" rx="6" fill="#00000018"/>
+<rect x="30" y="524" width="130" height="52" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="30" y="524" width="130" height="26" rx="6" fill="#1D9E75"/>
+<rect x="30" y="542" width="130" height="8" fill="#1D9E75"/>
+<text x="95" y="541" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">RespuestaEquipos</text>
+<text x="38" y="566" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">teams: List&lt;Equipo&gt;</text>
+<rect x="177" y="527" width="134" height="52" rx="6" fill="#00000018"/>
+<rect x="174" y="524" width="134" height="52" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="174" y="524" width="134" height="26" rx="6" fill="#1D9E75"/>
+<rect x="174" y="542" width="134" height="8" fill="#1D9E75"/>
+<text x="241" y="541" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">RespuestaDetalleEquipo</text>
+<text x="182" y="566" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">squad: List&lt;Player&gt;</text>
+<rect x="325" y="527" width="152" height="52" rx="6" fill="#00000018"/>
+<rect x="322" y="524" width="152" height="52" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="322" y="524" width="152" height="26" rx="6" fill="#1D9E75"/>
+<rect x="322" y="542" width="152" height="8" fill="#1D9E75"/>
+<text x="398" y="541" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">RespuestaClasificacion</text>
+<text x="330" y="566" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">standings: List&lt;Standing&gt;</text>
+<rect x="491" y="527" width="130" height="52" rx="6" fill="#00000018"/>
+<rect x="488" y="524" width="130" height="52" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="488" y="524" width="130" height="26" rx="6" fill="#1D9E75"/>
+<rect x="488" y="542" width="130" height="8" fill="#1D9E75"/>
+<text x="553" y="541" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">RespuestaGoleadores</text>
+<text x="496" y="566" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">scorers: List&lt;Scorer&gt;</text>
+<rect x="635" y="527" width="130" height="52" rx="6" fill="#00000018"/>
+<rect x="632" y="524" width="130" height="52" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="632" y="524" width="130" height="26" rx="6" fill="#1D9E75"/>
+<rect x="632" y="542" width="130" height="8" fill="#1D9E75"/>
+<text x="697" y="541" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">RespuestaPartidos</text>
+<text x="640" y="566" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">matches: List&lt;Match&gt;</text>
+<rect x="779" y="527" width="195" height="52" rx="6" fill="#00000018"/>
+<rect x="776" y="524" width="195" height="52" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="776" y="524" width="195" height="26" rx="6" fill="#1D9E75"/>
+<rect x="776" y="542" width="195" height="8" fill="#1D9E75"/>
+<text x="873" y="541" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">RespuestaTheSportsDb</text>
+<text x="784" y="566" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">player: List&lt;TheSportsDbPlayer&gt;?</text>
+<rect x="988" y="527" width="140" height="164" rx="6" fill="#00000018"/>
+<rect x="985" y="524" width="140" height="164" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="985" y="524" width="140" height="26" rx="6" fill="#1D9E75"/>
+<rect x="985" y="542" width="140" height="8" fill="#1D9E75"/>
+<text x="1055" y="541" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">TheSportsDbPlayer</text>
+<text x="993" y="566" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">idPlayer: String?</text>
+<text x="993" y="582" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">strPlayer: String?</text>
+<text x="993" y="598" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">strTeam: String?</text>
+<text x="993" y="614" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">strThumb: String?</text>
+<text x="993" y="630" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">strCutout: String?</text>
+<text x="993" y="646" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">strNationality: String?</text>
+<text x="993" y="662" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">dateBorn: String?</text>
+<text x="993" y="678" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">strPosition: String?</text>
+<rect x="1142" y="527" width="159" height="196" rx="6" fill="#00000018"/>
+<rect x="1139" y="524" width="159" height="196" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="1139" y="524" width="159" height="26" rx="6" fill="#1D9E75"/>
+<rect x="1139" y="542" width="159" height="8" fill="#1D9E75"/>
+<text x="1218" y="541" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">InformacionExtraJugador</text>
+<text x="1147" y="566" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">fullName: String</text>
+<text x="1147" y="582" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">position: String</text>
+<text x="1147" y="598" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">birthday: String</text>
+<text x="1147" y="614" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">nationality: String</text>
+<text x="1147" y="630" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">currentTeam: String</text>
+<text x="1147" y="646" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">contract: String</text>
+<text x="1147" y="662" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">marketValue: String</text>
+<text x="1147" y="678" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">preferredFoot: String</text>
+<text x="1147" y="694" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">matchesInDatabase: String</text>
+<text x="1147" y="710" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">relatedItems: List&lt;String&gt;</text>
+<rect x="1315" y="527" width="130" height="84" rx="6" fill="#00000018"/>
+<rect x="1312" y="524" width="130" height="84" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="1312" y="524" width="130" height="26" rx="6" fill="#1D9E75"/>
+<rect x="1312" y="542" width="130" height="8" fill="#1D9E75"/>
+<text x="1377" y="541" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">JugadorFirebase</text>
+<text x="1320" y="566" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">imageUrl: String</text>
+<text x="1320" y="582" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">playerName: String</text>
+<text x="1320" y="598" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">teamName: String</text>
+<rect x="1459" y="527" width="130" height="84" rx="6" fill="#00000018"/>
+<rect x="1456" y="524" width="130" height="84" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<rect x="1456" y="524" width="130" height="26" rx="6" fill="#1D9E75"/>
+<rect x="1456" y="542" width="130" height="8" fill="#1D9E75"/>
+<text x="1521" y="541" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">ResumenValoracion</text>
+<text x="1464" y="566" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">average: Double</text>
+<text x="1464" y="582" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">count: Int</text>
+<text x="1464" y="598" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#04342C">userRating: Int</text>
+<rect x="22" y="768" width="1506" height="218" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="790" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🌐  Capa · API  –  Retrofit Interfaces &amp; Parsers</text>
+<line x1="30" y1="794" x2="1520" y2="794" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="817" width="408" height="132" rx="6" fill="#00000018"/>
+<rect x="30" y="814" width="408" height="132" rx="6" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+<rect x="30" y="814" width="408" height="26" rx="6" fill="#378ADD"/>
+<rect x="30" y="832" width="408" height="8" fill="#378ADD"/>
+<text x="234" y="823" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="8" fill="#ffffff" font-style="italic">«interface»</text>
+<text x="234" y="835" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">ApiFutbol</text>
+<text x="38" y="856" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53" font-style="italic">getTeams(): Response&lt;RespuestaEquipos&gt;</text>
+<text x="38" y="872" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53" font-style="italic">getTeamDetail(id): Response&lt;RespuestaDetalleEquipo&gt;</text>
+<text x="38" y="888" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53" font-style="italic">getStandings(): RespuestaClasificacion</text>
+<text x="38" y="904" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53" font-style="italic">getScorers(limit): RespuestaGoleadores</text>
+<text x="38" y="920" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53" font-style="italic">getTeamMatches(id, competition): RespuestaPartidos</text>
+<text x="38" y="936" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53" font-style="italic">getLaLigaMatches(): RespuestaPartidos</text>
+<rect x="455" y="817" width="344" height="52" rx="6" fill="#00000018"/>
+<rect x="452" y="814" width="344" height="52" rx="6" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+<rect x="452" y="814" width="344" height="26" rx="6" fill="#378ADD"/>
+<rect x="452" y="832" width="344" height="8" fill="#378ADD"/>
+<text x="624" y="823" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="8" fill="#ffffff" font-style="italic">«interface»</text>
+<text x="624" y="835" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">ApiTheSportsDb</text>
+<text x="460" y="856" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53" font-style="italic">searchPlayerByName(p): RespuestaTheSportsDb</text>
+<rect x="813" y="817" width="130" height="68" rx="6" fill="#00000018"/>
+<rect x="810" y="814" width="130" height="68" rx="6" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+<rect x="810" y="814" width="130" height="26" rx="6" fill="#378ADD"/>
+<rect x="810" y="832" width="130" height="8" fill="#378ADD"/>
+<text x="875" y="823" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="8" fill="#ffffff" font-style="italic">«object»</text>
+<text x="875" y="835" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">ClienteRetrofit</text>
+<text x="818" y="856" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53">BASE_URL: String</text>
+<text x="818" y="872" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53">api: ApiFutbol</text>
+<rect x="957" y="817" width="152" height="68" rx="6" fill="#00000018"/>
+<rect x="954" y="814" width="152" height="68" rx="6" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+<rect x="954" y="814" width="152" height="26" rx="6" fill="#378ADD"/>
+<rect x="954" y="832" width="152" height="8" fill="#378ADD"/>
+<text x="1030" y="823" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="8" fill="#ffffff" font-style="italic">«object»</text>
+<text x="1030" y="835" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">RetrofitTheSportsDb</text>
+<text x="962" y="856" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53">BASE_URL: String</text>
+<text x="962" y="872" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53">api: ApiTheSportsDb</text>
+<rect x="1123" y="817" width="400" height="84" rx="6" fill="#00000018"/>
+<rect x="1120" y="814" width="400" height="84" rx="6" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+<rect x="1120" y="814" width="400" height="26" rx="6" fill="#378ADD"/>
+<rect x="1120" y="832" width="400" height="8" fill="#378ADD"/>
+<text x="1320" y="823" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="8" fill="#ffffff" font-style="italic">«object»</text>
+<text x="1320" y="835" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">ParserEstadisticasNativas</text>
+<text x="1128" y="856" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53" font-style="italic">parsePlayerHtml(html): InformacionExtraJugador</text>
+<text x="1128" y="872" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53" font-style="italic">extractValue(html, label): String  «private»</text>
+<text x="1128" y="888" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#042C53" font-style="italic">extractRelatedItems(html): List&lt;String&gt;  «private»</text>
+<rect x="22" y="994" width="1506" height="419" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="1016" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🔐  Capa · AUTENTICACIÓN  –  Firebase Auth</text>
+<line x1="30" y1="1020" x2="1520" y2="1020" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="1043" width="199" height="84" rx="6" fill="#00000018"/>
+<rect x="30" y="1040" width="199" height="84" rx="6" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2"/>
+<rect x="30" y="1040" width="199" height="26" rx="6" fill="#EF9F27"/>
+<rect x="30" y="1058" width="199" height="8" fill="#EF9F27"/>
+<text x="129" y="1057" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">EstadoAutenticacion</text>
+<text x="38" y="1082" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402">isLoading: Boolean</text>
+<text x="38" y="1098" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402">isLoggedIn: Boolean</text>
+<text x="38" y="1114" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402">error: String?</text>
+<rect x="246" y="1043" width="304" height="141" rx="6" fill="#00000018"/>
+<rect x="243" y="1040" width="304" height="141" rx="6" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2"/>
+<rect x="243" y="1040" width="304" height="26" rx="6" fill="#EF9F27"/>
+<rect x="243" y="1058" width="304" height="8" fill="#EF9F27"/>
+<text x="395" y="1057" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">RepositorioAutenticacion</text>
+<text x="251" y="1082" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402">auth: FirebaseAuth  «private»</text>
+<line x1="243" y1="1088" x2="547" y2="1088" stroke="#854F0B" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="251" y="1104" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">currentUser(): FirebaseUser?</text>
+<text x="251" y="1120" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">login(email, password)</text>
+<text x="251" y="1136" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">register(email, password)</text>
+<text x="251" y="1152" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">resetPassword(email)</text>
+<text x="251" y="1168" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">logout()</text>
+<rect x="564" y="1043" width="493" height="109" rx="6" fill="#00000018"/>
+<rect x="561" y="1040" width="493" height="109" rx="6" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2"/>
+<rect x="561" y="1040" width="493" height="26" rx="6" fill="#EF9F27"/>
+<rect x="561" y="1058" width="493" height="8" fill="#EF9F27"/>
+<text x="807" y="1057" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">ClienteAutenticacionGoogle</text>
+<text x="569" y="1082" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402">context: Context  «private»</text>
+<text x="569" y="1098" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402">auth: FirebaseAuth  «private»</text>
+<text x="569" y="1114" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402">credentialManager: CredentialManager  «private»</text>
+<line x1="561" y1="1120" x2="1054" y2="1120" stroke="#854F0B" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="569" y="1136" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">signInWithGoogle()</text>
+<rect x="1071" y="1043" width="451" height="333" rx="6" fill="#00000018"/>
+<rect x="1068" y="1040" width="451" height="333" rx="6" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2"/>
+<rect x="1068" y="1040" width="451" height="26" rx="6" fill="#EF9F27"/>
+<rect x="1068" y="1058" width="451" height="8" fill="#EF9F27"/>
+<text x="1293" y="1057" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">RepositorioUsuario</text>
+<text x="1076" y="1082" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402">auth: FirebaseAuth  «private»</text>
+<text x="1076" y="1098" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402">db: FirebaseFirestore  «private»</text>
+<line x1="1068" y1="1104" x2="1519" y2="1104" stroke="#854F0B" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="1076" y="1120" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">getUser(): Usuario?</text>
+<text x="1076" y="1136" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">createUserIfNotExists(email)</text>
+<text x="1076" y="1152" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">updateUsername(newUsername)</text>
+<text x="1076" y="1168" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">updateFavoriteTeam(name, crest)</text>
+<text x="1076" y="1184" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">updateProfileImage(imageUrl)</text>
+<text x="1076" y="1200" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">uploadProfileImage(uri): String</text>
+<text x="1076" y="1216" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">searchUsersByUsername(query): List&lt;Usuario&gt;</text>
+<text x="1076" y="1232" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">sendFriendRequest(friendUid)</text>
+<text x="1076" y="1248" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">acceptFriendRequest(friendUid)</text>
+<text x="1076" y="1264" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">rejectFriendRequest(friendUid)</text>
+<text x="1076" y="1280" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">removeFriend(friendUid)</text>
+<text x="1076" y="1296" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">getFriends(): List&lt;Usuario&gt;</text>
+<text x="1076" y="1312" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">getReceivedRequests(): List&lt;Usuario&gt;</text>
+<text x="1076" y="1328" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">getSentRequests(): List&lt;Usuario&gt;</text>
+<text x="1076" y="1344" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">getUserById(uid): Usuario?</text>
+<text x="1076" y="1360" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#412402" font-style="italic">isUsernameAvailable(username): Boolean</text>
+<rect x="22" y="1421" width="1506" height="211" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="1443" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🗄️  Capa · REPOSITORIOS</text>
+<line x1="30" y1="1447" x2="1520" y2="1447" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="1470" width="590" height="68" rx="6" fill="#00000018"/>
+<rect x="30" y="1467" width="590" height="68" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+<rect x="30" y="1467" width="590" height="26" rx="6" fill="#7F77DD"/>
+<rect x="30" y="1485" width="590" height="8" fill="#7F77DD"/>
+<text x="325" y="1484" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">RepositorioFutbol</text>
+<text x="38" y="1509" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#26215C" font-style="italic">getStandings(): RespuestaClasificacion</text>
+<text x="38" y="1525" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#26215C" font-style="italic">getScorers(): RespuestaGoleadores</text>
+<rect x="637" y="1470" width="885" height="125" rx="6" fill="#00000018"/>
+<rect x="634" y="1467" width="885" height="125" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+<rect x="634" y="1467" width="885" height="26" rx="6" fill="#7F77DD"/>
+<rect x="634" y="1485" width="885" height="8" fill="#7F77DD"/>
+<text x="1076" y="1484" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">RepositorioValoraciones</text>
+<text x="642" y="1509" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#26215C">db: FirebaseFirestore  «private»</text>
+<text x="642" y="1525" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#26215C">auth: FirebaseAuth  «private»</text>
+<line x1="634" y1="1531" x2="1519" y2="1531" stroke="#534AB7" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="642" y="1547" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#26215C" font-style="italic">rateEntity(entityType, entityId, rating)</text>
+<text x="642" y="1563" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#26215C" font-style="italic">getRatingSummary(entityType, entityId): ResumenValoracion</text>
+<text x="642" y="1579" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#26215C" font-style="italic">ratingDocId(entityType, entityId, userId)  «private»</text>
+<rect x="22" y="1640" width="1506" height="211" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="1662" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🧠  Capa · VIEWMODELS  –  MVVM State Holders</text>
+<line x1="30" y1="1666" x2="1520" y2="1666" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="1689" width="522" height="125" rx="6" fill="#00000018"/>
+<rect x="30" y="1686" width="522" height="125" rx="6" fill="#FAECE7" stroke="#993C1D" stroke-width="1.2"/>
+<rect x="30" y="1686" width="522" height="26" rx="6" fill="#D85A30"/>
+<rect x="30" y="1704" width="522" height="8" fill="#D85A30"/>
+<text x="291" y="1703" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">ClasificacionViewModel</text>
+<text x="38" y="1728" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">repository: RepositorioFutbol  «private»</text>
+<text x="38" y="1744" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">totalStandings: StateFlow&lt;List&lt;StandingTeam&gt;&gt;</text>
+<text x="38" y="1760" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">isLoading: StateFlow&lt;Boolean&gt;</text>
+<text x="38" y="1776" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">error: StateFlow&lt;String?&gt;</text>
+<line x1="30" y1="1782" x2="552" y2="1782" stroke="#993C1D" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="38" y="1798" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C" font-style="italic">loadStandings()</text>
+<rect x="569" y="1689" width="464" height="125" rx="6" fill="#00000018"/>
+<rect x="566" y="1686" width="464" height="125" rx="6" fill="#FAECE7" stroke="#993C1D" stroke-width="1.2"/>
+<rect x="566" y="1686" width="464" height="26" rx="6" fill="#D85A30"/>
+<rect x="566" y="1704" width="464" height="8" fill="#D85A30"/>
+<text x="798" y="1703" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">GoleadoresViewModel</text>
+<text x="574" y="1728" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">repository: RepositorioFutbol  «private»</text>
+<text x="574" y="1744" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">scorers: StateFlow&lt;List&lt;Scorer&gt;&gt;</text>
+<text x="574" y="1760" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">isLoading: StateFlow&lt;Boolean&gt;</text>
+<text x="574" y="1776" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">error: StateFlow&lt;String?&gt;</text>
+<line x1="566" y1="1782" x2="1030" y2="1782" stroke="#993C1D" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="574" y="1798" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C" font-style="italic">loadScorers()</text>
+<rect x="1047" y="1689" width="475" height="125" rx="6" fill="#00000018"/>
+<rect x="1044" y="1686" width="475" height="125" rx="6" fill="#FAECE7" stroke="#993C1D" stroke-width="1.2"/>
+<rect x="1044" y="1686" width="475" height="26" rx="6" fill="#D85A30"/>
+<rect x="1044" y="1704" width="475" height="8" fill="#D85A30"/>
+<text x="1281" y="1703" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">JugadoresViewModel</text>
+<text x="1052" y="1728" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">db: FirebaseFirestore  «private»</text>
+<text x="1052" y="1744" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">players: StateFlow&lt;List&lt;JugadorFirebase&gt;&gt;</text>
+<text x="1052" y="1760" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">isLoading: StateFlow&lt;Boolean&gt;</text>
+<text x="1052" y="1776" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C">error: StateFlow&lt;String?&gt;</text>
+<line x1="1044" y1="1782" x2="1519" y2="1782" stroke="#993C1D" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="1052" y="1798" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#4A1B0C" font-style="italic">loadPlayers()</text>
+<rect x="22" y="1859" width="1506" height="211" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="1881" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🖥️  Capa · UI  –  Pantallas de Autenticación</text>
+<line x1="30" y1="1885" x2="1520" y2="1885" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="1908" width="348" height="52" rx="6" fill="#00000018"/>
+<rect x="30" y="1905" width="348" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="30" y="1905" width="348" height="26" rx="6" fill="#639922"/>
+<rect x="30" y="1923" width="348" height="8" fill="#639922"/>
+<text x="204" y="1922" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaAutenticacion</text>
+<text x="38" y="1947" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – muestra Login o Registro según estado</text>
+<rect x="395" y="1908" width="300" height="125" rx="6" fill="#00000018"/>
+<rect x="392" y="1905" width="300" height="125" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="392" y="1905" width="300" height="26" rx="6" fill="#639922"/>
+<rect x="392" y="1923" width="300" height="8" fill="#639922"/>
+<text x="542" y="1922" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaLogin</text>
+<text x="400" y="1947" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">authRepository: RepositorioAutenticacion</text>
+<text x="400" y="1963" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">googleAuthClient: ClienteAutenticacionGoogle</text>
+<line x1="392" y1="1969" x2="692" y2="1969" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="400" y="1985" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – formulario email/pass + Google</text>
+<text x="400" y="2001" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onLoginSuccess: () -&gt; Unit</text>
+<text x="400" y="2017" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onGoToRegister: () -&gt; Unit</text>
+<rect x="709" y="1908" width="273" height="109" rx="6" fill="#00000018"/>
+<rect x="706" y="1905" width="273" height="109" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="706" y="1905" width="273" height="26" rx="6" fill="#639922"/>
+<rect x="706" y="1923" width="273" height="8" fill="#639922"/>
+<text x="842" y="1922" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaRegistro</text>
+<text x="714" y="1947" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">authRepository: RepositorioAutenticacion</text>
+<line x1="706" y1="1953" x2="979" y2="1953" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="714" y="1969" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – formulario registro</text>
+<text x="714" y="1985" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onRegisterSuccess: () -&gt; Unit</text>
+<text x="714" y="2001" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onGoToLogin: () -&gt; Unit</text>
+<rect x="996" y="1908" width="211" height="52" rx="6" fill="#00000018"/>
+<rect x="993" y="1905" width="211" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="993" y="1905" width="211" height="26" rx="6" fill="#639922"/>
+<rect x="993" y="1923" width="211" height="8" fill="#639922"/>
+<text x="1098" y="1914" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="8" fill="#ffffff" font-style="italic">«object»</text>
+<text x="1098" y="1926" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">MensajesErrorAutenticacion</text>
+<text x="1001" y="1947" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">getFriendlyAuthError(e): String</text>
+<rect x="1221" y="1908" width="300" height="52" rx="6" fill="#00000018"/>
+<rect x="1218" y="1905" width="300" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="1218" y="1905" width="300" height="26" rx="6" fill="#639922"/>
+<rect x="1218" y="1923" width="300" height="8" fill="#639922"/>
+<text x="1368" y="1922" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">FondoAutenticacion</text>
+<text x="1226" y="1947" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – degradado azul marino de fondo</text>
+<rect x="22" y="2078" width="1506" height="211" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="2100" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🖥️  Capa · UI  –  Equipos</text>
+<line x1="30" y1="2104" x2="1520" y2="2104" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="2127" width="774" height="125" rx="6" fill="#00000018"/>
+<rect x="30" y="2124" width="774" height="125" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="30" y="2124" width="774" height="26" rx="6" fill="#639922"/>
+<rect x="30" y="2142" width="774" height="8" fill="#639922"/>
+<text x="417" y="2141" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaEquipos</text>
+<text x="38" y="2166" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">teams: List&lt;Equipo&gt;</text>
+<text x="38" y="2182" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">scorers: List&lt;Scorer&gt;</text>
+<line x1="30" y1="2188" x2="804" y2="2188" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="38" y="2204" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – cuadrícula de equipos LaLiga</text>
+<text x="38" y="2220" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onTeamClick: (Equipo) -&gt; Unit</text>
+<text x="38" y="2236" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onNotificationsClick: () -&gt; Unit</text>
+<rect x="821" y="2127" width="701" height="125" rx="6" fill="#00000018"/>
+<rect x="818" y="2124" width="701" height="125" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="818" y="2124" width="701" height="26" rx="6" fill="#639922"/>
+<rect x="818" y="2142" width="701" height="8" fill="#639922"/>
+<text x="1168" y="2141" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">AdaptadorEquipos</text>
+<text x="826" y="2166" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">equipos: List&lt;Equipo&gt;</text>
+<line x1="818" y1="2172" x2="1519" y2="2172" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="826" y="2188" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onCreateViewHolder(): EquipoViewHolder</text>
+<text x="826" y="2204" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onBindViewHolder(holder, position)</text>
+<text x="826" y="2220" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">getItemCount(): Int</text>
+<text x="826" y="2236" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">EquipoViewHolder (inner class)</text>
+<rect x="22" y="2297" width="1506" height="342" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="2319" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🖥️  Capa · UI  –  Detalle Equipo &amp; Jugador</text>
+<line x1="30" y1="2323" x2="1520" y2="2323" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="2346" width="525" height="109" rx="6" fill="#00000018"/>
+<rect x="30" y="2343" width="525" height="109" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="30" y="2343" width="525" height="26" rx="6" fill="#639922"/>
+<rect x="30" y="2361" width="525" height="8" fill="#639922"/>
+<text x="292" y="2360" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaDetalleEquipo</text>
+<text x="38" y="2385" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">team: Equipo</text>
+<line x1="30" y1="2391" x2="555" y2="2391" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="38" y="2407" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – tabs: Resumen / Plantilla / Partidos</text>
+<text x="38" y="2423" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onBackClick: () -&gt; Unit</text>
+<text x="38" y="2439" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onPlayerClick: (Player) -&gt; Unit</text>
+<rect x="572" y="2346" width="410" height="52" rx="6" fill="#00000018"/>
+<rect x="569" y="2343" width="410" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="569" y="2343" width="410" height="26" rx="6" fill="#639922"/>
+<rect x="569" y="2361" width="410" height="8" fill="#639922"/>
+<text x="774" y="2360" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">CabeceraDetalleEquipo</text>
+<text x="577" y="2385" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – escudo + nombre + estadio</text>
+<rect x="996" y="2346" width="525" height="52" rx="6" fill="#00000018"/>
+<rect x="993" y="2343" width="525" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="993" y="2343" width="525" height="26" rx="6" fill="#639922"/>
+<rect x="993" y="2361" width="525" height="8" fill="#639922"/>
+<text x="1255" y="2360" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PestanasDetalleEquipo</text>
+<text x="1001" y="2385" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – TabRow: Resumen, Plantilla, Partidos</text>
+<rect x="33" y="2477" width="275" height="116" rx="6" fill="#00000018"/>
+<rect x="30" y="2474" width="275" height="116" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="30" y="2474" width="275" height="26" rx="6" fill="#639922"/>
+<rect x="30" y="2492" width="275" height="8" fill="#639922"/>
+<text x="167" y="2491" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">SeccionResumenEquipo</text>
+<text x="38" y="2516" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – estadísticas + racha + goles</text>
+<text x="38" y="2532" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">MiniStatCard()</text>
+<text x="38" y="2548" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">GoalStatCard()</text>
+<text x="38" y="2564" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">CirculoRacha(resultado)</text>
+<text x="38" y="2580" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">SectionLabel(text)</text>
+<rect x="322" y="2477" width="281" height="52" rx="6" fill="#00000018"/>
+<rect x="319" y="2474" width="281" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="319" y="2474" width="281" height="26" rx="6" fill="#639922"/>
+<rect x="319" y="2492" width="281" height="8" fill="#639922"/>
+<text x="459" y="2491" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">SeccionJugadoresEquipo</text>
+<text x="327" y="2516" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – lista de jugadores del equipo</text>
+<rect x="617" y="2477" width="268" height="100" rx="6" fill="#00000018"/>
+<rect x="614" y="2474" width="268" height="100" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="614" y="2474" width="268" height="26" rx="6" fill="#639922"/>
+<rect x="614" y="2492" width="268" height="8" fill="#639922"/>
+<text x="748" y="2491" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">SeccionPartidosEquipo</text>
+<text x="622" y="2516" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – partidos jugados y próximos</text>
+<text x="622" y="2532" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">PartidoItem()</text>
+<text x="622" y="2548" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">ResultadoBadge()</text>
+<text x="622" y="2564" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">EquipoLinea()</text>
+<rect x="899" y="2477" width="307" height="100" rx="6" fill="#00000018"/>
+<rect x="896" y="2474" width="307" height="100" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="896" y="2474" width="307" height="26" rx="6" fill="#639922"/>
+<rect x="896" y="2492" width="307" height="8" fill="#639922"/>
+<text x="1049" y="2483" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="8" fill="#ffffff" font-style="italic">«object»</text>
+<text x="1049" y="2495" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">UtilidadesDetalleEquipo</text>
+<text x="904" y="2516" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">calcularResultadoPartido(match, teamId): String</text>
+<text x="904" y="2532" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">traducirPosicion(position): String</text>
+<text x="904" y="2548" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">formatoHoraPartido(utcDate): String</text>
+<text x="904" y="2564" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">formatoFechaPartido(utcDate): String</text>
+<rect x="1220" y="2477" width="301" height="125" rx="6" fill="#00000018"/>
+<rect x="1217" y="2474" width="301" height="125" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="1217" y="2474" width="301" height="26" rx="6" fill="#639922"/>
+<rect x="1217" y="2492" width="301" height="8" fill="#639922"/>
+<text x="1367" y="2491" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaDetalleJugador</text>
+<text x="1225" y="2516" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">player: Player</text>
+<line x1="1217" y1="2522" x2="1518" y2="2522" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="1225" y="2538" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – info + estadísticas + valoración</text>
+<text x="1225" y="2554" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">PlayerFloatingInfoCard()</text>
+<text x="1225" y="2570" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">PlayerInfoLine()</text>
+<text x="1225" y="2586" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onBackClick: () -&gt; Unit</text>
+<rect x="22" y="2647" width="1506" height="170" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="2669" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🖥️  Capa · UI  –  Clasificación &amp; Goleadores</text>
+<line x1="30" y1="2673" x2="1520" y2="2673" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="2696" width="280" height="52" rx="6" fill="#00000018"/>
+<rect x="30" y="2693" width="280" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="30" y="2693" width="280" height="26" rx="6" fill="#639922"/>
+<rect x="30" y="2711" width="280" height="8" fill="#639922"/>
+<text x="170" y="2710" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaClasificacion</text>
+<text x="38" y="2735" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – tabs: Clasificación / Jornada / Goleadores</text>
+<rect x="327" y="2696" width="280" height="52" rx="6" fill="#00000018"/>
+<rect x="324" y="2693" width="280" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="324" y="2693" width="280" height="26" rx="6" fill="#639922"/>
+<rect x="324" y="2711" width="280" height="8" fill="#639922"/>
+<text x="464" y="2710" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PestanasClasificacion</text>
+<text x="332" y="2735" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – TabRow: Clasificación, Jornada, Goleadores</text>
+<rect x="621" y="2696" width="165" height="84" rx="6" fill="#00000018"/>
+<rect x="618" y="2693" width="165" height="84" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="618" y="2693" width="165" height="26" rx="6" fill="#639922"/>
+<rect x="618" y="2711" width="165" height="8" fill="#639922"/>
+<text x="700" y="2710" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">TablaClasificacion</text>
+<text x="626" y="2735" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – tabla de 20 equipos</text>
+<text x="626" y="2751" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">StandingItem(team)</text>
+<text x="626" y="2767" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">StandingHeader()</text>
+<rect x="800" y="2696" width="250" height="68" rx="6" fill="#00000018"/>
+<rect x="797" y="2693" width="250" height="68" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="797" y="2693" width="250" height="26" rx="6" fill="#639922"/>
+<rect x="797" y="2711" width="250" height="8" fill="#639922"/>
+<text x="922" y="2710" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">SeccionJornada</text>
+<text x="805" y="2735" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – selector jornada + lista de partidos</text>
+<text x="805" y="2751" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">PartidoRankingItem(match)</text>
+<rect x="1064" y="2696" width="195" height="84" rx="6" fill="#00000018"/>
+<rect x="1061" y="2693" width="195" height="84" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="1061" y="2693" width="195" height="26" rx="6" fill="#639922"/>
+<rect x="1061" y="2711" width="195" height="8" fill="#639922"/>
+<text x="1158" y="2710" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">ListaGoleadores</text>
+<text x="1069" y="2735" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – lista vertical goleadores</text>
+<text x="1069" y="2751" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">ScorerItem(scorer, players)</text>
+<text x="1069" y="2767" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">ScorersHeader()</text>
+<rect x="1273" y="2696" width="245" height="84" rx="6" fill="#00000018"/>
+<rect x="1270" y="2693" width="245" height="84" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="1270" y="2693" width="245" height="26" rx="6" fill="#639922"/>
+<rect x="1270" y="2711" width="245" height="8" fill="#639922"/>
+<text x="1392" y="2710" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">TarjetasGoleadores</text>
+<text x="1278" y="2735" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – tarjetas top goleadores</text>
+<text x="1278" y="2751" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">ScorersCardItem(scorer, position, players)</text>
+<text x="1278" y="2767" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">ScorersViewSelector(selectedMode, onModeSelected)</text>
+<rect x="22" y="2825" width="1506" height="163" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="2847" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🖥️  Capa · UI  –  Comparador de Jugadores</text>
+<line x1="30" y1="2851" x2="1520" y2="2851" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="2874" width="253" height="77" rx="6" fill="#00000018"/>
+<rect x="30" y="2871" width="253" height="77" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="30" y="2871" width="253" height="26" rx="6" fill="#639922"/>
+<rect x="30" y="2889" width="253" height="8" fill="#639922"/>
+<text x="156" y="2888" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaComparador</text>
+<text x="38" y="2913" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">scorers: List&lt;Scorer&gt;</text>
+<line x1="30" y1="2919" x2="283" y2="2919" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="38" y="2935" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – comparación lado a lado</text>
+<rect x="300" y="2874" width="322" height="52" rx="6" fill="#00000018"/>
+<rect x="297" y="2871" width="322" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="297" y="2871" width="322" height="26" rx="6" fill="#639922"/>
+<rect x="297" y="2889" width="322" height="8" fill="#639922"/>
+<text x="458" y="2888" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">SelectorJugador</text>
+<text x="305" y="2913" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – buscador de jugador para comparar</text>
+<rect x="636" y="2874" width="295" height="52" rx="6" fill="#00000018"/>
+<rect x="633" y="2871" width="295" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="633" y="2871" width="295" height="26" rx="6" fill="#639922"/>
+<rect x="633" y="2889" width="295" height="8" fill="#639922"/>
+<text x="780" y="2888" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">TarjetaComparacionJugador</text>
+<text x="641" y="2913" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – tarjeta resumen de un jugador</text>
+<rect x="945" y="2874" width="343" height="52" rx="6" fill="#00000018"/>
+<rect x="942" y="2871" width="343" height="52" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="942" y="2871" width="343" height="26" rx="6" fill="#639922"/>
+<rect x="942" y="2889" width="343" height="8" fill="#639922"/>
+<text x="1113" y="2888" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">FilaEstadisticaComparador</text>
+<text x="950" y="2913" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – fila con stat izq | barra | stat der</text>
+<rect x="1302" y="2874" width="219" height="68" rx="6" fill="#00000018"/>
+<rect x="1299" y="2871" width="219" height="68" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="1299" y="2871" width="219" height="26" rx="6" fill="#639922"/>
+<rect x="1299" y="2889" width="219" height="8" fill="#639922"/>
+<text x="1408" y="2880" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="8" fill="#ffffff" font-style="italic">«object»</text>
+<text x="1408" y="2892" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">UtilidadesComparador</text>
+<text x="1307" y="2913" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">safeDivide(value, total): Double</text>
+<text x="1307" y="2929" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">formatDecimal(value): String</text>
+<rect x="22" y="2996" width="1506" height="397" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="3018" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🖥️  Capa · UI  –  Perfil &amp; Social</text>
+<line x1="30" y1="3022" x2="1520" y2="3022" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="3045" width="562" height="157" rx="6" fill="#00000018"/>
+<rect x="30" y="3042" width="562" height="157" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="30" y="3042" width="562" height="26" rx="6" fill="#639922"/>
+<rect x="30" y="3060" width="562" height="8" fill="#639922"/>
+<text x="311" y="3059" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaPerfil</text>
+<text x="38" y="3084" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">teams: List&lt;Equipo&gt;</text>
+<line x1="30" y1="3090" x2="592" y2="3090" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="38" y="3106" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – datos usuario + opciones perfil</text>
+<text x="38" y="3122" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">ProfileAvatar()</text>
+<text x="38" y="3138" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">ProfileButton()</text>
+<text x="38" y="3154" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onEditProfileClick: () -&gt; Unit</text>
+<text x="38" y="3170" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onFriendsClick: () -&gt; Unit</text>
+<text x="38" y="3186" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onLogout: () -&gt; Unit</text>
+<rect x="609" y="3045" width="412" height="141" rx="6" fill="#00000018"/>
+<rect x="606" y="3042" width="412" height="141" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="606" y="3042" width="412" height="26" rx="6" fill="#639922"/>
+<rect x="606" y="3060" width="412" height="8" fill="#639922"/>
+<text x="812" y="3059" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaEditarPerfil</text>
+<text x="614" y="3084" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">currentUsername: String</text>
+<text x="614" y="3100" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">currentProfileImageUrl: String</text>
+<line x1="606" y1="3106" x2="1018" y2="3106" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="614" y="3122" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – edita nombre + foto</text>
+<text x="614" y="3138" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">bitmapToUri(context, bitmap): Uri</text>
+<text x="614" y="3154" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onBack: () -&gt; Unit</text>
+<text x="614" y="3170" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onSaved: () -&gt; Unit</text>
+<rect x="1035" y="3045" width="487" height="93" rx="6" fill="#00000018"/>
+<rect x="1032" y="3042" width="487" height="93" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="1032" y="3042" width="487" height="26" rx="6" fill="#639922"/>
+<rect x="1032" y="3060" width="487" height="8" fill="#639922"/>
+<text x="1275" y="3059" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaEquipoFavorito</text>
+<text x="1040" y="3084" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">teams: List&lt;Equipo&gt;</text>
+<line x1="1032" y1="3090" x2="1519" y2="3090" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="1040" y="3106" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – selección equipo favorito</text>
+<text x="1040" y="3122" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onTeamSelected: () -&gt; Unit</text>
+<rect x="33" y="3224" width="348" height="93" rx="6" fill="#00000018"/>
+<rect x="30" y="3221" width="348" height="93" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="30" y="3221" width="348" height="26" rx="6" fill="#639922"/>
+<rect x="30" y="3239" width="348" height="8" fill="#639922"/>
+<text x="204" y="3238" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaPerfilUsuario</text>
+<text x="38" y="3263" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404">userId: String</text>
+<line x1="30" y1="3269" x2="378" y2="3269" stroke="#3B6D11" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="38" y="3285" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – perfil público de otro usuario</text>
+<text x="38" y="3301" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onBack: () -&gt; Unit</text>
+<rect x="395" y="3224" width="387" height="84" rx="6" fill="#00000018"/>
+<rect x="392" y="3221" width="387" height="84" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="392" y="3221" width="387" height="26" rx="6" fill="#639922"/>
+<rect x="392" y="3239" width="387" height="8" fill="#639922"/>
+<text x="585" y="3238" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaPrivacidadSeguridad</text>
+<text x="400" y="3263" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – opciones privacidad + cerrar sesión</text>
+<text x="400" y="3279" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onBack: () -&gt; Unit</text>
+<text x="400" y="3295" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onLogout: () -&gt; Unit</text>
+<rect x="796" y="3224" width="340" height="132" rx="6" fill="#00000018"/>
+<rect x="793" y="3221" width="340" height="132" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="793" y="3221" width="340" height="26" rx="6" fill="#639922"/>
+<rect x="793" y="3239" width="340" height="8" fill="#639922"/>
+<text x="963" y="3238" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaAmigos</text>
+<text x="801" y="3263" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – buscar usuarios + solicitudes</text>
+<text x="801" y="3279" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">SectionTitle()</text>
+<text x="801" y="3295" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">RequestRow()</text>
+<text x="801" y="3311" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">UserRow()</text>
+<text x="801" y="3327" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">UserAvatar(user)</text>
+<text x="801" y="3343" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onUserClick: (String) -&gt; Unit</text>
+<rect x="1150" y="3224" width="371" height="68" rx="6" fill="#00000018"/>
+<rect x="1147" y="3221" width="371" height="68" rx="6" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1.2"/>
+<rect x="1147" y="3221" width="371" height="26" rx="6" fill="#639922"/>
+<rect x="1147" y="3239" width="371" height="8" fill="#639922"/>
+<text x="1332" y="3238" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">PantallaNotificaciones</text>
+<text x="1155" y="3263" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">@Composable – solicitudes de amistad pendientes</text>
+<text x="1155" y="3279" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#173404" font-style="italic">onBack: () -&gt; Unit</text>
+<rect x="22" y="3401" width="1506" height="234" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="3423" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🧩  Capa · COMPONENTES REUTILIZABLES</text>
+<line x1="30" y1="3427" x2="1520" y2="3427" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="3450" width="454" height="68" rx="6" fill="#00000018"/>
+<rect x="30" y="3447" width="454" height="68" rx="6" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.2"/>
+<rect x="30" y="3447" width="454" height="26" rx="6" fill="#888780"/>
+<rect x="30" y="3465" width="454" height="8" fill="#888780"/>
+<text x="257" y="3464" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">BarraInferiorApp</text>
+<text x="38" y="3489" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A" font-style="italic">@Composable – NavigationBar con 4 tabs</text>
+<text x="38" y="3505" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A" font-style="italic">onHomeClick, onRankingClick, onCompareClick, onProfileClick</text>
+<rect x="501" y="3450" width="362" height="52" rx="6" fill="#00000018"/>
+<rect x="498" y="3447" width="362" height="52" rx="6" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.2"/>
+<rect x="498" y="3447" width="362" height="26" rx="6" fill="#888780"/>
+<rect x="498" y="3465" width="362" height="8" fill="#888780"/>
+<text x="679" y="3464" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">CabeceraPantalla</text>
+<text x="506" y="3489" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A" font-style="italic">@Composable – TopAppBar genérica con botón back</text>
+<rect x="877" y="3450" width="369" height="52" rx="6" fill="#00000018"/>
+<rect x="874" y="3447" width="369" height="52" rx="6" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.2"/>
+<rect x="874" y="3447" width="369" height="26" rx="6" fill="#888780"/>
+<rect x="874" y="3465" width="369" height="8" fill="#888780"/>
+<text x="1058" y="3464" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">EstrellasValoracion</text>
+<text x="882" y="3489" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A" font-style="italic">@Composable – 5 estrellas interactivas de rating</text>
+<rect x="1260" y="3450" width="261" height="148" rx="6" fill="#00000018"/>
+<rect x="1257" y="3447" width="261" height="148" rx="6" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.2"/>
+<rect x="1257" y="3447" width="261" height="26" rx="6" fill="#888780"/>
+<rect x="1257" y="3465" width="261" height="8" fill="#888780"/>
+<text x="1387" y="3456" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="8" fill="#ffffff" font-style="italic">«object»</text>
+<text x="1387" y="3468" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">ColoresApp</text>
+<text x="1265" y="3489" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A">BackgroundTop/Middle/Bottom: Color</text>
+<text x="1265" y="3505" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A">CardDark, CardSoft: Color</text>
+<text x="1265" y="3521" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A">AccentGreen: Color (0xFF35D6A3)</text>
+<text x="1265" y="3537" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A">AccentBlue: Color (0xFF4D75C9)</text>
+<text x="1265" y="3553" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A">TextPrimary, TextSecondary: Color</text>
+<text x="1265" y="3569" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A">MainBackgroundBrush: Brush</text>
+<text x="1265" y="3585" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#2C2C2A">ButtonPrimary, Danger: Color</text>
+<rect x="22" y="3643" width="1506" height="307" rx="8" fill="#F8F8F6" stroke="#CCCCCC" stroke-width="1"/>
+<text x="30" y="3665" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#555555">🚀  Punto de Entrada</text>
+<line x1="30" y1="3669" x2="1520" y2="3669" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="33" y="3692" width="144" height="100" rx="6" fill="#00000018"/>
+<rect x="30" y="3689" width="144" height="100" rx="6" fill="#FCEBEB" stroke="#A32D2D" stroke-width="1.2"/>
+<rect x="30" y="3689" width="144" height="26" rx="6" fill="#E24B4A"/>
+<rect x="30" y="3707" width="144" height="8" fill="#E24B4A"/>
+<text x="102" y="3698" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="8" fill="#ffffff" font-style="italic">«enum»</text>
+<text x="102" y="3710" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" fill="#ffffff">MainTab</text>
+<text x="38" y="3731" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">TEAMS</text>
+<text x="38" y="3747" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">STANDINGS</text>
+<text x="38" y="3763" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">COMPARE</text>
+<text x="38" y="3779" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">PROFILE</text>
+<rect x="191" y="3692" width="690" height="52" rx="6" fill="#00000018"/>
+<rect x="188" y="3689" width="690" height="52" rx="6" fill="#FCEBEB" stroke="#A32D2D" stroke-width="1.2"/>
+<rect x="188" y="3689" width="690" height="26" rx="6" fill="#E24B4A"/>
+<rect x="188" y="3707" width="690" height="8" fill="#E24B4A"/>
+<text x="533" y="3706" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">SplashScreen</text>
+<text x="196" y="3731" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313" font-style="italic">@Composable – logo animado + barra de carga</text>
+<rect x="895" y="3692" width="626" height="221" rx="6" fill="#00000018"/>
+<rect x="892" y="3689" width="626" height="221" rx="6" fill="#FCEBEB" stroke="#A32D2D" stroke-width="1.2"/>
+<rect x="892" y="3689" width="626" height="26" rx="6" fill="#E24B4A"/>
+<rect x="892" y="3707" width="626" height="8" fill="#E24B4A"/>
+<text x="1205" y="3706" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">MainActivity</text>
+<text x="900" y="3731" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">selectedTeam: Equipo?</text>
+<text x="900" y="3747" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">selectedPlayer: Player?</text>
+<text x="900" y="3763" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">selectedTab: MainTab</text>
+<text x="900" y="3779" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">teams: List&lt;Equipo&gt;</text>
+<text x="900" y="3795" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">isLoggedIn: Boolean</text>
+<text x="900" y="3811" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">showSplash: Boolean</text>
+<text x="900" y="3827" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">showProfile: Boolean</text>
+<text x="900" y="3843" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313">notificationCount: Int</text>
+<line x1="892" y1="3849" x2="1518" y2="3849" stroke="#A32D2D" stroke-width="0.6" stroke-dasharray="3,2"/>
+<text x="900" y="3865" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313" font-style="italic">onCreate(savedInstanceState)</text>
+<text x="900" y="3881" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313" font-style="italic">Compose state-based routing (when)</text>
+<text x="900" y="3897" font-family="'Segoe UI',Arial,sans-serif" font-size="10" fill="#501313" font-style="italic">FirebaseAuth guard + listener Firestore</text>
+<rect x="0" y="3968" width="1550" height="28" fill="#1B2B4B"/>
+<text x="775" y="3984" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="9" fill="#ffffff55">LaLigaInsight © Héctor Cuéllar &amp; César Alonso  ·  Generado automáticamente  ·  Clases, interfaces y componentes</text>
+</svg>
